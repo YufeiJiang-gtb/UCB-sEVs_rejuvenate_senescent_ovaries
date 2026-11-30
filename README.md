@@ -1,0 +1,2 @@
+# Multi-omics analysis to explore the mechanisms of umbilical cord blood vesicles (UCB-sEVs) rejuvenating senescent ovaries
+To investigate the cellular landscape of ovarian aging and its reversal by UCB-sEVs, we performed single-cell RNA sequencing (scRNA-seq) on ovarian samples from PBS→Young, PBS→Aged, and UCB-sEV→Aged females, which reveals the role of UCB-sEVs in regulating the proportion and gene expression of ovarian cells, as well as improving the ovarian microenvironment.
